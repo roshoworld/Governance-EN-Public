@@ -1,0 +1,5 @@
+root: ./
+
+structure:
+  readme: 00-Front-Matter/README.md
+  summary: SUMMARY.md

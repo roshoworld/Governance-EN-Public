@@ -1,3 +1,15 @@
+---
+book: "Enterprise Governance in Times of AI"
+part: "Part I: The Problem"
+chapter: 1
+title: "The Governance Problem Is Not New"
+status: complete
+target_words: 2800
+date_drafted: 2026-06-02
+concepts: ["governance entropy gap", "rule irrelevance", "governance drift", "organizational entropy"]
+relates_to: ["CHAPTER-02-AI-Accelerates-Entropy-Cascade", "CHAPTER-06-The-Entropositive-Principle"]
+---
+
 # CHAPTER 1: THE GOVERNANCE PROBLEM IS NOT NEW
 
 ## The Accuracy Question
