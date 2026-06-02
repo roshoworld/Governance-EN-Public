@@ -1,0 +1,26 @@
+{
+  "title": "Enterprise Governance in Times of AI",
+  "description": "Building Anti-Terminator Architecture for Deterministic Decision Gates",
+  "author": "Rosho",
+  "plugins": ["highlight", "theme-default"],
+  "pluginsConfig": {
+    "theme-default": {
+      "showLevel": false,
+      "styles": {
+        "website": "styles/website.css"
+      }
+    }
+  },
+  "styles": {
+    "website": "styles/website.css"
+  },
+  "structure": {
+    "readme": "00-Front-Matter/README.md",
+    "summary": "SUMMARY.md"
+  },
+  "links": {
+    "sidebar": {
+      "Qaori": "https://qaori.com"
+    }
+  }
+}
